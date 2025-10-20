@@ -1,4 +1,4 @@
-🧠 Python 104 — Final Project: Bank Account Simulator (with Git Workflow)
+🧠 Python 101 — Final Project: Bank Account Simulator (with Git Workflow)
 🎯 Goal
 
 This project introduces you to object-oriented programming (OOP) and version control with Git.
@@ -17,15 +17,16 @@ This is a hands-on exercise in writing organized, modular Python code and contri
 
 - Create a new branch for your work (example name):
 
-'''feature/add-bank-logic'''
-
+```
+feature/add-bank-logic
+```
 ---
 
 🧱 Step 2 — Open the Project
 
-Open bank_system.py in VS Code or your preferred text editor.
-You will see several incomplete classes and method stubs with pass statements.
-Your job is to replace each pass with working code.
+Open ```bank_system.py``` in VS Code or your preferred text editor.
+You will see several incomplete classes and method stubs with ```pass``` statements.
+Your job is to replace each ```pass``` with working code.
 Each TODO comment includes pseudocode to guide you.
 
 ---
@@ -33,7 +34,7 @@ Each TODO comment includes pseudocode to guide you.
 🧠 Step 3 — Complete the Implementation
 
 Use the pseudocode comments as your guide.
-When done, run the file (python bank_system.py) and verify that the output matches your expectations.
+When done, run the file (```python bank_system.py```) and verify that the output matches your expectations.
 
 ---
 
@@ -41,7 +42,7 @@ When done, run the file (python bank_system.py) and verify that the output match
 
 - In GitHub Desktop, commit your changes with a clear message:
 
-Completed bank system project with full OOP implementation
+```Completed bank system project with full OOP implementation```
 
 
 - Push your branch to GitHub.
