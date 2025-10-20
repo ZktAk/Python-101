@@ -1,5 +1,5 @@
 """
-Python 104 — Final Project
+Python 101 — Final Project
 Bank Account Simulator
 Complete the code below following the TODOs and pseudocode provided.
 """
